@@ -33,8 +33,8 @@ What we will learn in this series
 -Form Handling✔️
 -Conditional Rendering✔️
 -Hooks
--Custom Hooks
--CSS in React
+-Custom Hooks✔️
+-CSS in React✔️
 -React Router✔️
 -Context API
 -Performance Optimization
